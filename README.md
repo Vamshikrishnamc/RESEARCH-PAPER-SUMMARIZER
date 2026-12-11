@@ -15,8 +15,6 @@
 \
 
 
-🌐 [**Live Demo**](https://your-vercel-app-url.vercel.app) · 📂 [**GitHub Repository**](https://github.com/shivutengali61-crypto/researchflow-ai)
-
 \</div>
 
 ---
